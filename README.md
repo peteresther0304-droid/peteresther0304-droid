@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Esther Peter 👋🏽
 
-<!--
-**peteresther0304-droid/peteresther0304-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Registered Nurse | Prompt Engineer | Generative AI & AI Content Creator
 
-Here are some ideas to get you started:
+I'm a Registered Nurse and Prompt Engineer passionate about using Generative AI to create practical solutions and simplify complex information.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My healthcare background has sparked my interest in exploring how AI can be applied to healthcare, education, communication, and other real-world challenges.
+
+## 🚀 Areas of Interest
+
+- Prompt Engineering
+- Generative AI
+- AI Content Creation
+- AI in Healthcare
+- AI-powered solutions
+- AI-assisted education
+- Creative problem solving
+
+## 🛠️ Skills
+
+- Prompt Design & Optimization
+- Generative AI
+- AI Content Creation
+- AI-assisted Research
+- Digital Technology
+- Healthcare Knowledge
+
+## 📚 Currently Learning
+
+I'm continuously developing my skills in Artificial Intelligence, Prompt Engineering, and practical AI applications through hands-on projects.
+
+## 🎯 My Goal
+
+To combine my healthcare experience with Artificial Intelligence to create useful, ethical, and human-centered solutions.
+
+## 🤝 Let's Connect
+
+I'm open to learning opportunities, collaborations, AI projects, and internship opportunities.
+
+**LinkedIn:** [Connect with me on LinkedIn][www.linkedin.com/in/esther-peter-a398003a2]
